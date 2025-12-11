@@ -1,0 +1,58 @@
+<html>
+    <title>Leave management System for faculty</title>
+    <style>
+        .h1{
+            color: blue;
+            font-family: sans-serif;
+ align-items: center;
+        }
+        .form{
+            align-items: center;
+            border: 5px;
+            border-radius: 10px;
+        }
+        .button{
+            background-color: aqua;
+            color: white;
+            border-radius: 20px;
+            size: 50px;
+ padding: 50px;
+        }
+    </style>
+    <script>
+        function validate(){
+     let name=document.getElementById("name").value;
+      let password=document.getElementById("password").value;
+       let email=document.getElementById("email").value;
+       if(name===""){
+        alert("Name Should not be empty");
+        return false;
+       }
+       if(password.length<6){
+        alert("Password should be atleast 6 characters");
+        return false;
+       }
+       if(!email.includes==="@"||!email.includes==="."){
+        alert("Enter Valid EMail adress");
+        return false;
+       }
+        }
+    </script>
+    <body bgcolor="aqua">
+        <h1 align="center">Faculty Leave management System</h1>
+          <form border="1" align ="center">
+            <label>Name:</label>
+            <input type="text" id="name"><br><br>
+            <label>Badge ID:</label>
+            <input type="text" placeholder="Badge id in number"><br><br>
+            <label>EMail:</label>
+            <input type="text" id="email"><br><br>
+            <label>password:</label>
+            <input type="password" id="password"><br><br>
+            <label>Reason for absence:</label>
+            <input type="textarea" placeholder="Enter Reason"><br><br>
+  <input type="button" value="Submit" id="button" onclick="return validate()"> 
+           
+          </form> 
+    </body>
+</html>
